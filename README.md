@@ -953,3 +953,12 @@ setInterval(() => {
   console.log(document.hidden);
 }, 1000);
 ```
+
+## quick shortcuts for $ and $$
+
+https://github.com/hchiam/learning-js/blob/main/document.querySelectorAll.shortened.js
+
+```js
+const $ = s => document.querySelector(s);
+const $$ = s => [...document.querySelectorAll(s)];
+```
